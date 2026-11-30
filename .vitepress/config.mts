@@ -1,28 +1,34 @@
 import { defineConfig } from 'vitepress'
 
-// https://vitepress.dev/reference/site-config
 export default defineConfig({
-  title: "My Awesome Project",
-  description: "A VitePress Site",
-  themeConfig: {
-    // https://vitepress.dev/reference/default-theme-config
-    nav: [
-      { text: 'Home', link: '/' },
-      { text: 'Examples', link: '/markdown-examples' }
-    ],
+  title: "Zotero Help",
+  description: "Zotero 插件指南",
+  
+  // 1. 强制限定扫描目录为当前项目根目录
+  srcDir: '.',
+  
+  // 2. 忽略无关文件（特别是 node_modules 和任何隐藏的系统缓存）
+  srcExclude: [
+    '**/node_modules/**',
+    '**/.git/**',
+    '**/SKILL.md' // 强制排除这个报错的文件名
+  ],
 
+  themeConfig: {
+    nav: [
+      { text: '首页', link: '/' },
+      { text: '插件指南', link: '/plugins/' }
+    ],
     sidebar: [
       {
-        text: 'Examples',
+        text: '指南',
         items: [
-          { text: 'Markdown Examples', link: '/markdown-examples' },
-          { text: 'Runtime API Examples', link: '/api-examples' }
+          { text: '介绍', link: '/' }
         ]
       }
     ],
-
     socialLinks: [
-      { icon: 'github', link: 'https://github.com/vuejs/vitepress' }
+      { icon: 'github', link: 'https://github.com/2019168508/zotero-help' }
     ]
   }
 })

@@ -1,0 +1,8 @@
+{
+  "name": "zotero-help",
+  "compatibility_date": "2026-11-30",
+  "assets": {
+    "directory": "./.vitepress/dist",
+    "not_found_handling": "single-page-application"
+  }
+}
