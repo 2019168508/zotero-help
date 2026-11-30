@@ -1,25 +1,8 @@
 ---
-# https://vitepress.dev/reference/default-theme-home-page
-layout: home
-
-hero:
-  name: "My Awesome Project"
-  text: "A VitePress Site"
-  tagline: My great project tagline
-  actions:
-    - theme: brand
-      text: Markdown Examples
-      link: /markdown-examples
-    - theme: alt
-      text: API Examples
-      link: /api-examples
-
-features:
-  - title: Feature A
-    details: Lorem ipsum dolor sit amet, consectetur adipiscing elit
-  - title: Feature B
-    details: Lorem ipsum dolor sit amet, consectetur adipiscing elit
-  - title: Feature C
-    details: Lorem ipsum dolor sit amet, consectetur adipiscing elit
+layout: page
+title: Zotero 使用经验与精选插件教程
+titleTemplate: Zotero 研助 · :title
+description: Zotero 研助（zotero.help）分享 Zotero 使用经验、精选插件介绍与保姆级配置教程、常见报错与避坑排查，顺带记录站长自研插件的使用说明。
 ---
 
+<HomeView />

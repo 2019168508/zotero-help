@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <!-- Archival warm paper tile -->
+  <rect x="8" y="8" width="112" height="112" rx="24" fill="#FAF9F6" stroke="#DDD8CE" stroke-width="2.5"/>
+  <!-- Minimalist open scholarly book -->
+  <path d="M24 37C24 33.6863 26.6863 31 30 31H55C60 31 64 35 64 40V95C64 91 60.5 88 56 88H30C26.6863 88 24 85.3137 24 82V37Z" fill="#FFFFFF" stroke="#24303C" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M104 37C104 33.6863 101.314 31 98 31H73C68 31 64 35 64 40V95C64 91 67.5 88 72 88H98C101.314 88 104 85.3137 104 82V37Z" fill="#FFFFFF" stroke="#24303C" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Left page: Oxblood Z -->
+  <path d="M35 49H52L35 70H52" stroke="#9E2A2B" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Right page: Scholarly red seal "助" + fine sage index line -->
+  <rect x="73" y="42" width="22" height="22" rx="4.5" fill="#9E2A2B"/>
+  <text x="84" y="58.5" text-anchor="middle" fill="#FAF9F6" font-family="'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', serif" font-size="14.5" font-weight="700">助</text>
+  <line x1="73" y1="73" x2="95" y2="73" stroke="#3D6B5E" stroke-width="3.2" stroke-linecap="round"/>
+</svg>

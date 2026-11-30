@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <rect x="6" y="6" width="116" height="116" rx="26" fill="#FAF9F6" stroke="#D8D2C5" stroke-width="4"/>
+  <path d="M20 35C20 31.6863 22.6863 29 26 29H54C59.5 29 64 33.5 64 39V97C64 92.5 60 89 55 89H26C22.6863 89 20 86.3137 20 83V35Z" fill="#FFFFFF" stroke="#24303C" stroke-width="4.2" stroke-linejoin="round"/>
+  <path d="M108 35C108 31.6863 105.314 29 102 29H74C68.5 29 64 33.5 64 39V97C64 92.5 68 89 73 89H102C105.314 89 108 86.3137 108 83V35Z" fill="#FFFFFF" stroke="#24303C" stroke-width="4.2" stroke-linejoin="round"/>
+  <path d="M33 48H52L33 71H52" stroke="#9E2A2B" stroke-width="6.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="73" y="40" width="24" height="24" rx="5" fill="#9E2A2B"/>
+  <text x="85" y="58" text-anchor="middle" fill="#FAF9F6" font-family="'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', serif" font-size="16" font-weight="700">助</text>
+  <line x1="73" y1="74" x2="97" y2="74" stroke="#3D6B5E" stroke-width="4.5" stroke-linecap="round"/>
+</svg>
