@@ -110,6 +110,15 @@
   line-height: 1.82;
 }
 
+/* 教程截图素净边框与呼吸留白 */
+.vp-doc img {
+  display: block;
+  margin: 18px auto;
+  border: 1px solid var(--vp-c-border);
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(28, 36, 43, 0.04);
+}
+
 /* 学术三线表风格 */
 .vp-doc table {
   display: table;

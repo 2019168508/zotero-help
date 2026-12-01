@@ -94,14 +94,14 @@
 
     <section class="zh-section">
       <div class="zh-section-head">
-        <h2>即将陆续更新的专题</h2>
+        <h2>精选与近期专题</h2>
         <span>按科研高频检索需求持续补充教程</span>
       </div>
       <div class="zh-faq-grid">
-        <a class="zh-faq-row" href="/guide/">Zotero 全新安装、界面设置与基础文献管理工作流<span>使用指南</span></a>
+        <a class="zh-faq-row" href="/guide/batch-import-chinese-papers">Zotero 批量免费下载中文文献教程<span>使用指南</span></a>
+        <a class="zh-faq-row" href="/plugins/originals/scitila">Scitila 思提：中文文献批量下载与 AI 辅助阅读插件<span>自研插件</span></a>
         <a class="zh-faq-row" href="/plugins/">Zotero 必装精品插件清单与安装避坑说明<span>插件教程</span></a>
         <a class="zh-faq-row" href="/faq/">知网 / 万方中文文献元数据抓取失败排查清单<span>避坑排查</span></a>
-        <a class="zh-faq-row" href="/faq/">Zotero 免费同步空间不足时的多端同步方案对比<span>避坑排查</span></a>
       </div>
     </section>
   </main>

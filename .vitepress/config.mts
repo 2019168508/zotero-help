@@ -66,7 +66,8 @@ export default defineConfig({
         {
           text: 'Zotero 使用指南',
           items: [
-            { text: '指南总览', link: '/guide/' }
+            { text: '指南总览', link: '/guide/' },
+            { text: '批量免费下载中文文献', link: '/guide/batch-import-chinese-papers' }
           ]
         }
       ],
@@ -81,7 +82,8 @@ export default defineConfig({
           text: '站长自研插件',
           collapsed: false,
           items: [
-            { text: '自研插件目录', link: '/plugins/originals/' }
+            { text: '自研插件目录', link: '/plugins/originals/' },
+            { text: 'Scitila 思提', link: '/plugins/originals/scitila' }
           ]
         }
       ],
