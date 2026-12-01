@@ -67,7 +67,8 @@ export default defineConfig({
           text: 'Zotero 使用指南',
           items: [
             { text: '指南总览', link: '/guide/' },
-            { text: '批量免费下载中文文献', link: '/guide/batch-import-chinese-papers' }
+            { text: '批量免费下载中文文献', link: '/guide/batch-import-chinese-papers' },
+            { text: '写 SCI 可以引用中文文献吗', link: '/guide/cite-chinese-papers-in-sci' }
           ]
         }
       ],

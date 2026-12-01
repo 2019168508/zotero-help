@@ -99,8 +99,8 @@
       </div>
       <div class="zh-faq-grid">
         <a class="zh-faq-row" href="/guide/batch-import-chinese-papers">Zotero 批量免费下载中文文献教程<span>使用指南</span></a>
+        <a class="zh-faq-row" href="/guide/cite-chinese-papers-in-sci">写 SCI 论文可以引用中文文献吗？<span>使用指南</span></a>
         <a class="zh-faq-row" href="/plugins/originals/scitila">Scitila 思提：中文文献批量下载与 AI 辅助阅读插件<span>自研插件</span></a>
-        <a class="zh-faq-row" href="/plugins/">Zotero 必装精品插件清单与安装避坑说明<span>插件教程</span></a>
         <a class="zh-faq-row" href="/faq/">知网 / 万方中文文献元数据抓取失败排查清单<span>避坑排查</span></a>
       </div>
     </section>
