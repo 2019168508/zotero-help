@@ -11,6 +11,7 @@ description: Zotero 入门安装、文献分类整理、WebDAV 多端同步与 W
 - [Zotero 批量免费下载中文文献教程](/guide/batch-import-chinese-papers)
 - [写 SCI 论文可以引用中文文献吗？](/guide/cite-chinese-papers-in-sci)
 - [用百度网盘挂载 Zotero 附件，实现异地科研](/guide/zotero-baidu-netdisk-attachments)
+- [Zotero 附件跨电脑同步原理](/guide/zotero-linked-attachment-sync-principle)
 :::
 
 ## 规划内容方向
