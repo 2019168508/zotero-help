@@ -68,7 +68,8 @@ export default defineConfig({
           items: [
             { text: '指南总览', link: '/guide/' },
             { text: '批量免费下载中文文献', link: '/guide/batch-import-chinese-papers' },
-            { text: '写 SCI 可以引用中文文献吗', link: '/guide/cite-chinese-papers-in-sci' }
+            { text: '写 SCI 可以引用中文文献吗', link: '/guide/cite-chinese-papers-in-sci' },
+            { text: '百度网盘挂载附件做异地同步', link: '/guide/zotero-baidu-netdisk-attachments' }
           ]
         }
       ],
