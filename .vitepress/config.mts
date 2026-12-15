@@ -57,11 +57,21 @@ export default defineConfig({
     nav: [
       { text: '首页', link: '/' },
       { text: '使用指南', link: '/guide/', activeMatch: '^/guide/' },
+      { text: 'Word 排版', link: '/word/', activeMatch: '^/word/' },
       { text: '插件教程', link: '/plugins/', activeMatch: '^/plugins/' },
       { text: '避坑排查', link: '/faq/', activeMatch: '^/faq/' }
     ],
 
     sidebar: {
+      '/word/': [
+        {
+          text: 'Word 排版',
+          items: [
+            { text: '栏目总览', link: '/word/' },
+            { text: 'Word 标尺上的四个缩进标记', link: '/word/paragraph-indent-markers' }
+          ]
+        }
+      ],
       '/guide/': [
         {
           text: 'Zotero 使用指南',

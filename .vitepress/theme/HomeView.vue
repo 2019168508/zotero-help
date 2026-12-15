@@ -95,9 +95,11 @@
     <section class="zh-section">
       <div class="zh-section-head">
         <h2>精选与近期专题</h2>
-        <span>按科研高频检索需求持续补充教程</span>
+        <span>按科研高频检索需求持续补充教程与工具</span>
       </div>
       <div class="zh-faq-grid">
+        <a class="zh-faq-row" href="/word/indent-demo/" target="_blank" rel="noopener">Word 段落缩进交互演示：拖动标尺看效果<span>动手试试</span></a>
+        <a class="zh-faq-row" href="/word/paragraph-indent-markers">Word 首行缩进、悬挂缩进怎么区分？<span>Word 排版</span></a>
         <a class="zh-faq-row" href="/guide/batch-import-chinese-papers">Zotero 批量免费下载中文文献教程<span>使用指南</span></a>
         <a class="zh-faq-row" href="/guide/cite-chinese-papers-in-sci">写 SCI 论文可以引用中文文献吗？<span>使用指南</span></a>
         <a class="zh-faq-row" href="/plugins/originals/scitila">Scitila 思提：中文文献批量下载与 AI 辅助阅读插件<span>自研插件</span></a>
