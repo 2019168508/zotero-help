@@ -68,7 +68,8 @@ export default defineConfig({
           text: 'Word 排版',
           items: [
             { text: '栏目总览', link: '/word/' },
-            { text: 'Word 标尺上的四个缩进标记', link: '/word/paragraph-indent-markers' }
+            { text: 'Word 标尺上的四个缩进标记', link: '/word/paragraph-indent-markers' },
+            { text: '用制表位排二歧检索表', link: '/word/dichotomous-key-tab-stops' }
           ]
         }
       ],

@@ -99,6 +99,8 @@
       </div>
       <div class="zh-faq-grid">
         <a class="zh-faq-row" href="/word/indent-demo/" target="_blank" rel="noopener">Word 段落缩进交互演示：拖动标尺看效果<span>动手试试</span></a>
+        <a class="zh-faq-row" href="/word/dichotomous-key-demo/" target="_blank" rel="noopener">Word 检索表制表位交互演示：右端编号和学名一起对齐<span>动手试试</span></a>
+        <a class="zh-faq-row" href="/word/dichotomous-key-tab-stops">Word 检索表排版：用制表位代替空格<span>Word 排版</span></a>
         <a class="zh-faq-row" href="/word/paragraph-indent-markers">Word 首行缩进、悬挂缩进怎么区分？<span>Word 排版</span></a>
         <a class="zh-faq-row" href="/guide/batch-import-chinese-papers">Zotero 批量免费下载中文文献教程<span>使用指南</span></a>
         <a class="zh-faq-row" href="/guide/cite-chinese-papers-in-sci">写 SCI 论文可以引用中文文献吗？<span>使用指南</span></a>

@@ -13,6 +13,11 @@ description: Word 文档排版技巧与交互演示，整理标尺、段落、�
 
 拖动水平标尺上的四个标记，实时查看首行缩进、悬挂缩进、左缩进和右缩进对段落的影响。演示页支持中英文示例，也可以关闭辅助线查看纯预览效果。
 
+<a href="/word/dichotomous-key-demo/" target="_blank" rel="noopener">检索表制表位交互演示 →</a>
+
+拖动右对齐制表位，查看检索表右端的编号和学名如何一起移动；可切换平行式、定距式，并关闭前导符或 Tab 标记。
+
 ## 文章
 
 - [Word 首行缩进、悬挂缩进、左缩进、右缩进的区别](/word/paragraph-indent-markers)
+- [Word 二歧检索表怎么排版？用制表位代替空格](/word/dichotomous-key-tab-stops)
