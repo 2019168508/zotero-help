@@ -105,7 +105,8 @@ export default defineConfig({
         {
           text: '常见问题与避坑',
           items: [
-            { text: '报错排查总览', link: '/faq/' }
+            { text: '报错排查总览', link: '/faq/' },
+            { text: 'Antigravity 升级提示无法关闭', link: '/faq/antigravity-update-cannot-close' }
           ]
         }
       ]
